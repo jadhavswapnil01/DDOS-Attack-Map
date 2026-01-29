@@ -1,0 +1,11 @@
+{
+  "executionEnvironments": [
+    {
+      "root": ".",
+      "extraPaths": [
+        "backend/MachineLearning/src",
+        "backend/MachineLearning"
+      ]
+    }
+  ]
+}

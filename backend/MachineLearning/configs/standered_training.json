@@ -1,0 +1,43 @@
+{
+  "training_config": {
+    "dataset_config": "standard",
+    "max_samples_per_dataset": 100000,
+    "test_size": 0.2,
+    "batch_size": 100,
+    "random_seed": 42
+  },
+  
+  "model_config": {
+    "tier_a_model": "lightgbm",
+    "enable_hpo": true,
+    "hpo_trials": 50,
+    "escalation_threshold": 0.7
+  },
+  
+  "feature_engineering": {
+    "max_features": 500,
+    "temporal_windows": [10, 60, 300],
+    "enable_graph_features": false,
+    "enable_geo_enrichment": false
+  },
+  
+  "data_paths": {
+    "cic_ddos_2019": "C:/Users/swapn/CPP Dev/ddos-attack-map-ADV/backend/MachineLearning/src/data/CIC-DDoS2019 Dataset/CIC-DDoS2019 Dataset",
+    "cic_ids_2017": "C:/Users/swapn/CPP Dev/ddos-attack-map-ADV/backend/MachineLearning/src/data/archive(13)",
+    "unsw_nb15": "C:/Users/swapn/CPP Dev/ddos-attack-map-ADV/backend/MachineLearning/src/data/OneDrive_2025-08-23/CSV Files"
+  },
+  
+  "output_config": {
+    "output_dir": "results/standard_training",
+    "save_models": true,
+    "save_visualizations": true,
+    "log_level": "INFO"
+  },
+  
+  "performance_targets": {
+    "tier_a_latency_ms": 50,
+    "tier_b_latency_ms": 2000,
+    "min_accuracy": 0.95,
+    "max_false_positive_rate": 0.05
+  }
+}

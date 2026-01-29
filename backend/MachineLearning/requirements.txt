@@ -1,0 +1,126 @@
+# -------------------------------
+# Core ML Libraries
+# -------------------------------
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.2
+xgboost==2.1.1
+lightgbm==4.5.0
+optuna==3.4.0
+
+# -------------------------------
+# Deep Learning (GPU: RTX 4050, CUDA 11.8)
+# -------------------------------
+torch==2.2.2+cu118
+torchvision==0.17.2+cu118
+torchaudio==2.2.2+cu118
+--extra-index-url https://download.pytorch.org/whl/cu118
+
+# TensorFlow (last stable for Python 3.10 + Windows)
+tensorflow==2.15.1    # ✅ works on Python 3.10, Windows, CPU/GPU
+# tensorflow-intel==2.15.0  # (optional, better on Windows CPU)
+# If GPU needed → install WSL2 Ubuntu with CUDA toolkit (TF 2.13+ not supported on Win native)
+
+# Graph Neural Networks
+torch-geometric==2.5.3
+
+# -------------------------------
+# Model Serving & Optimization
+# -------------------------------
+onnx==1.15.0
+onnxruntime-gpu==1.16.3
+# tensorrt==8.6.1
+
+# -------------------------------
+# Time Series & Data Processing
+# -------------------------------
+pyarrow==15.0.2
+fastparquet==2024.5.0
+dask[complete]==2024.5.1
+polars==1.5.0
+
+# -------------------------------
+# Feature Engineering
+# -------------------------------
+featuretools==1.30.0
+tsfresh==0.20.2
+category_encoders==2.6.3
+
+# -------------------------------
+# Model Explainability
+# -------------------------------
+shap==0.44.1
+lime==0.2.0.1
+eli5==0.13.0
+
+# -------------------------------
+# Visualization & Monitoring
+# -------------------------------
+matplotlib==3.9.0
+seaborn==0.13.2
+plotly==5.22.0
+bokeh==3.4.2
+mlflow==2.14.1
+wandb==0.17.0
+
+# -------------------------------
+# Data Loading & Network Features
+# -------------------------------
+networkx==3.3
+scapy==2.5.0
+cicflowmeter==0.1.4
+netaddr==0.10.1
+geoip2==4.8.0
+maxminddb==2.6.2
+
+# -------------------------------
+# Threat Intelligence APIs
+# -------------------------------
+# abuseipdb==1.3.0   # latest stable on PyPI
+shodan==1.31.0
+requests==2.32.3
+aiohttp==3.9.5
+asyncio-throttle==1.0.2
+
+# -------------------------------
+# Real-time Processing & Serving
+# -------------------------------
+redis==5.0.7
+celery==5.4.0
+kafka-python==2.0.2
+pydantic==2.7.1
+
+# -------------------------------
+# Model Registry & Tracking
+# -------------------------------
+dvc[all]==3.51.0
+bentoml==1.3.10
+
+# -------------------------------
+# Progress Bars & Utilities
+# -------------------------------
+tqdm==4.66.4
+rich==13.7.1
+loguru==0.7.2
+
+# -------------------------------
+# Testing & Quality
+# -------------------------------
+pytest==8.2.0
+pytest-asyncio==0.23.7
+black==24.4.2
+flake8==7.0.0
+
+# -------------------------------
+# System Monitoring
+# -------------------------------
+psutil==5.9.8
+gpustat==1.1.1
+nvidia-ml-py==11.525.150
+
+# -------------------------------
+# Extra Utils
+# -------------------------------
+pytricia==1.0.2
+ip2location==8.10.5
+fakeredis[async]==2.24.0

@@ -1,0 +1,62 @@
+================================================================================
+DDOS DETECTION MODEL TRAINING REPORT
+================================================================================
+
+Generated: 2025-08-25 13:35:47
+
+TRAINING CONFIGURATION
+----------------------------------------
+Samples: 100,000
+Attack Ratio: 30.0%
+Features: 62
+Output Directory: .
+
+DATASET STATISTICS
+----------------------------------------
+Total Samples: 100,000
+Benign Samples: 70,000 (70.0%)
+Attack Samples: 30,000 (30.0%)
+Features: 62
+Missing Values: 0
+Duplicate Rows: 0
+
+MODEL COMPARISON RESULTS
+----------------------------------------
+1. XGBOOST
+   CV ROC-AUC: 0.9615 ± 0.0013
+   Test ROC-AUC: 0.9603
+   Test PR-AUC: 0.9384
+   F1-Score: 0.8489
+   Accuracy: 0.9179
+   Precision: 0.9472
+   Recall: 0.7690
+
+2. LIGHTGBM
+   CV ROC-AUC: 0.9375 ± 0.0021
+   Test ROC-AUC: 0.9472
+   Test PR-AUC: 0.9194
+   F1-Score: 0.8014
+   Accuracy: 0.8985
+   Precision: 0.9704
+   Recall: 0.6825
+
+SELECTED MODEL: XGBOOST
+----------------------------------------
+Selected based on highest cross-validation ROC-AUC
+Training Time: 22.2s
+
+
+GENERATED FILES
+----------------------------------------
+- model.joblib: Trained model
+- plots/: Visualization plots
+- data/synthetic/: Generated datasets (if enabled)
+- training_report.txt: This report
+
+NEXT STEPS
+----------------------------------------
+1. Review generated plots for data quality assessment
+2. Test model on independent validation data
+3. Consider model deployment if performance is realistic
+4. Monitor model performance in production
+5. Retrain periodically with new attack patterns

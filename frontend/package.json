@@ -1,0 +1,80 @@
+{
+  "name": "ddos-attack-map-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Real-time DDoS attack visualization with interactive 3D globe",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "format": "prettier --write \"src/**/*.{js,jsx,css,md}\"",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.4",
+    "@react-three/fiber": "^9.3.0",
+    "clsx": "^2.0.0",
+    "d3": "^7.8.5",
+    "d3-scale-chromatic": "^3.0.0",
+    "date-fns": "^2.30.0",
+    "framer-motion": "^12.23.12",
+    "globe.gl": "^2.27.2",
+    "gsap": "^3.13.0",
+    "lucide-react": "^0.540.0",
+    "prop-types": "^15.8.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-globe.gl": "^2.24.0",
+    "recharts": "^2.8.0",
+    "stats.js": "^0.17.0",
+    "three": "^0.179.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.33.0",
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.0",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^5.0.0",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^9.33.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.3.0",
+    "postcss": "^8.4.32",
+    "prettier": "^3.1.1",
+    "tailwindcss": "^3.3.6",
+    "vite": "^7.1.2",
+    "vitest": "^1.0.4"
+  },
+  "keywords": [
+    "ddos",
+    "cybersecurity",
+    "visualization",
+    "react",
+    "threejs",
+    "globe",
+    "real-time",
+    "machine-learning"
+  ],
+  "author": {
+    "name": "Live DDoS Attack Map",
+    "email": "contact@example.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/ddos-attack-map.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/ddos-attack-map/issues"
+  },
+  "homepage": "https://github.com/your-username/ddos-attack-map#readme",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}

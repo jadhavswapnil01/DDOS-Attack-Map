@@ -1,0 +1,15 @@
+# Python
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+# ML artifacts / data
+*.db
+*.pkl
+*.csv
+*.joblib
+*.onnx
+
+backend/synthetic/
+backend/MachineLearning/data/
+backend/MachineLearning/results/

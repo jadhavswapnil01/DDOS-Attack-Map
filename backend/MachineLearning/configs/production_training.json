@@ -1,0 +1,75 @@
+{
+  "training_config": {
+    "mixed_precision": true,
+    "gradient_accumulation_steps": 2,
+    "use_gpu": true,
+    "gpu_batch_size": 2000,
+    "max_samples_per_dataset": 75000,
+    "dataset_config": "extended",
+    "test_size": 0.2,
+    "batch_size": 100,
+    "random_seed": 42
+  },
+
+  "model_config": {
+    "tier_a_model": "lightgbm",
+    "enable_hpo": true,
+    "hpo_trials": 150,
+    "escalation_threshold": 0.7
+  },
+
+  "feature_engineering": {
+    "dtype_downcast": true,
+    "chunk_row_size": 10000,
+    "memmap_fallback": true,
+    "max_in_memory_cells": 200000000,
+    "max_features": 500,
+    "max_features_per_anomaly_type": 90,
+    "temporal_windows": [1, 5, 10, 30, 60, 300, 500],
+    "enable_graph_features": true,
+    "enable_geo_enrichment": true,
+    "geoip_db_path": "C:/Users/swapn/Downloads/GeoLite2-City_20250822/GeoLite2-City_20250822/GeoLite2-City.mmdb",
+    "geolite_blocks_csvs": [
+      "C:/Users/swapn/CPP Dev/ddos-attack-map-ADV/backend/MachineLearning/src/data/GeoLite2-City-CSV_20250822/GeoLite2-City-CSV_20250822/GeoLite2-City-Blocks-IPv4.csv",
+      "C:/Users/swapn/CPP Dev/ddos-attack-map-ADV/backend/MachineLearning/src/data/GeoLite2-City-CSV_20250822/GeoLite2-City-CSV_20250822/GeoLite2-City-Blocks-IPv6.csv"
+    ],
+    "geolite_locations_csvs": [
+      "C:/Users/swapn/CPP Dev/ddos-attack-map-ADV/backend/MachineLearning/src/data/GeoLite2-City-CSV_20250822/GeoLite2-City-CSV_20250822/GeoLite2-City-Locations-en.csv"
+    ],
+    "geolite_asn_csv": "C:/Users/swapn/CPP Dev/ddos-attack-map-ADV/backend/MachineLearning/src/data/GeoLite2-ASN-CSV_20250823/GeoLite2-ASN-CSV_20250823/GeoLite2-ASN-Blocks-IPv4.csv",
+    "ip2location_path": "C:/Users/swapn/CPP Dev/ddos-attack-map-ADV/backend/MachineLearning/src/data/IP2LOCATION-LITE-DB11.IPV6.BIN/IP2LOCATION-LITE-DB11.IPV6.BIN",
+    "abstractapi_key": "dd1e5f27071a4883b8d0b8c7bf4cc816",
+    "ipgeolocation_key": "34708d4674f24843ad540affdd8505de",
+    "redis_url": "redis://localhost:6379/0",
+    "geo_cache_shelve_path": "C:/Users/swapn/CPP Dev/ddos-attack-map-ADV/backend/MachineLearning/src/data/geo_cache.db",
+    "geo_api_order": ["abstractapi", "ipgeolocation"]
+  },
+
+  "data_paths": {
+    "CIC-DDoS2019": "C:/Users/swapn/CPP Dev/ddos-attack-map-ADV/backend/MachineLearning/src/data/CIC-DDoS2019 Dataset/CIC-DDoS2019 Dataset",
+    "CIC-IDS2017": "C:/Users/swapn/CPP Dev/ddos-attack-map-ADV/backend/MachineLearning/src/data/archive(13)",
+    "UNSW-NB15": "C:/Users/swapn/CPP Dev/ddos-attack-map-ADV/backend/MachineLearning/src/data/OneDrive_2025-08-23/CSV Files/Training and Testing Sets",
+    "CSV-01-12": "C:/Users/swapn/CPP Dev/ddos-attack-map-ADV/backend/MachineLearning/src/data/CSV-01-12/01-12",
+    "CSV-03-11": "C:/Users/swapn/CPP Dev/ddos-attack-map-ADV/backend/MachineLearning/src/data/CSV-03-11(1)/03-11"
+  },
+
+  "output_config": {
+    "output_dir": "results/production_training",
+    "save_models": true,
+    "save_visualizations": true,
+    "log_level": "INFO"
+  },
+
+  "mlflow_config": {
+    "experiment_name": "ddos_detection_production",
+    "tracking_uri": "sqlite:///mlflow.db",
+    "enable_tracking": true
+  },
+
+  "performance_targets": {
+    "tier_a_latency_ms": 25,
+    "tier_b_latency_ms": 1500,
+    "min_accuracy": 0.95,
+    "max_false_positive_rate": 0.05
+  }
+}
